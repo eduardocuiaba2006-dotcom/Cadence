@@ -150,7 +150,7 @@ export const AppearanceDrawer: React.FC<AppearanceDrawerProps> = ({
                         aria-pressed={active}
                         className={`flex items-center justify-center gap-2 py-2.5 px-3 rounded-lg border text-sm font-medium transition-colors whitespace-nowrap ${
                           active
-                            ? 'border-[var(--accent-500)] bg-[var(--accent-soft)] text-[var(--accent-text)]'
+                            ? 'border-[var(--accent-500)] bg-[var(--accent-soft)] text-[var(--accent-link)]'
                             : 'border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800'
                         }`}
                       >
@@ -185,7 +185,7 @@ export const AppearanceDrawer: React.FC<AppearanceDrawerProps> = ({
                         aria-pressed={active}
                         className={`flex items-center justify-center gap-2 py-2.5 px-3 rounded-lg border text-sm font-medium transition-colors whitespace-nowrap ${
                           active
-                            ? 'border-[var(--accent-500)] bg-[var(--accent-soft)] text-[var(--accent-text)]'
+                            ? 'border-[var(--accent-500)] bg-[var(--accent-soft)] text-[var(--accent-link)]'
                             : 'border-slate-200 dark:border-slate-800 text-slate-700 dark:text-slate-300 hover:bg-slate-50 dark:hover:bg-slate-800'
                         }`}
                       >

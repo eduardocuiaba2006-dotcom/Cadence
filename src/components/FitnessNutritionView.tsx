@@ -1184,7 +1184,7 @@ export const FitnessNutritionView: React.FC<FitnessNutritionViewProps> = ({
                   <button
                     type="button"
                     onClick={() => setActiveTab('health_sync')}
-                    className="text-xs font-medium text-[var(--accent-text)] hover:underline whitespace-nowrap"
+                    className="text-xs font-medium text-[var(--accent-link)] hover:underline whitespace-nowrap"
                   >
                     {t.fitness.syncToGoogleHealthLink}
                   </button>
@@ -1216,7 +1216,7 @@ export const FitnessNutritionView: React.FC<FitnessNutritionViewProps> = ({
                               onClick={() => void handleShareWorkoutToHealthApp(w)}
                               aria-label={t.fitness.syncWorkoutAria(w.title)}
                               title={t.fitness.syncWorkoutTitle}
-                              className="p-1.5 rounded-lg text-slate-400 hover:text-[var(--accent-text)] transition-colors"
+                              className="p-1.5 rounded-lg text-slate-400 hover:text-[var(--accent-link)] transition-colors"
                             >
                               <UploadCloud className="w-3.5 h-3.5" aria-hidden="true" />
                             </button>
@@ -1374,7 +1374,7 @@ export const FitnessNutritionView: React.FC<FitnessNutritionViewProps> = ({
                           <button
                             type="button"
                             onClick={() => void handleShareWorkoutToHealthApp(w)}
-                            className="inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-medium rounded-lg bg-[var(--accent-soft)] text-[var(--accent-text)] hover:opacity-90 transition-opacity whitespace-nowrap"
+                            className="inline-flex items-center gap-1 px-2.5 py-1.5 text-xs font-medium rounded-lg bg-[var(--accent-soft)] text-[var(--accent-link)] hover:opacity-90 transition-opacity whitespace-nowrap"
                           >
                             <Share2 className="w-3.5 h-3.5" aria-hidden="true" />
                             <span>{t.fitness.syncTcxBtn}</span>
@@ -1579,7 +1579,7 @@ export const FitnessNutritionView: React.FC<FitnessNutritionViewProps> = ({
               <button
                 type="button"
                 onClick={() => handleAdjustWater(250)}
-                className="px-2 py-0.5 text-xs font-medium rounded bg-[var(--accent-soft)] text-[var(--accent-500)] hover:opacity-85 whitespace-nowrap"
+                className="px-2 py-0.5 text-xs font-medium rounded bg-[var(--accent-soft)] text-[var(--accent-link)] hover:opacity-85 whitespace-nowrap"
               >
                 +250 ml
               </button>

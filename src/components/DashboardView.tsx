@@ -4,10 +4,8 @@ import {
   Calendar,
   Check,
   Clock,
-  Dumbbell,
   Flame,
   GraduationCap,
-  Plus,
 } from 'lucide-react';
 import { motion } from 'motion/react';
 import { useLanguage } from '../i18n/LanguageContext';
@@ -129,31 +127,11 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
   return (
     <div className="space-y-8">
       {/* Greeting Header */}
-      <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4">
-        <div>
-          <p className="text-sm text-slate-500 dark:text-slate-400">{todayLabel}</p>
-          <h1 className="font-display text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white mt-1">
-            {t.dashboard.greeting(firstName)}
-          </h1>
-        </div>
-        <div className="flex items-center gap-2.5">
-          <button
-            type="button"
-            onClick={() => onNavigate('tasks')}
-            className="inline-flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-lg bg-[var(--accent-500)] text-[var(--accent-contrast)] hover:bg-[var(--accent-600)] transition-colors whitespace-nowrap shrink-0"
-          >
-            <Plus className="w-4 h-4" aria-hidden="true" />
-            <span>{t.dashboard.quickTask}</span>
-          </button>
-          <button
-            type="button"
-            onClick={() => onNavigate('fitness')}
-            className="inline-flex items-center gap-2 px-4 py-2 text-sm font-medium rounded-lg border border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-700 dark:text-slate-200 hover:bg-slate-100 dark:hover:bg-slate-800 transition-colors whitespace-nowrap shrink-0"
-          >
-            <Dumbbell className="w-4 h-4" aria-hidden="true" />
-            <span>{t.dashboard.logWorkout}</span>
-          </button>
-        </div>
+      <div>
+        <p className="text-sm text-slate-500 dark:text-slate-400">{todayLabel}</p>
+        <h1 className="font-display text-2xl sm:text-3xl font-bold tracking-tight text-slate-900 dark:text-white mt-1">
+          {t.dashboard.greeting(firstName)}
+        </h1>
       </div>
 
       {/* 4-Column Daily Goals KPI Strip */}
@@ -264,7 +242,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
               <button
                 type="button"
                 onClick={() => onNavigate('calendar')}
-                className="inline-flex items-center gap-1 text-xs font-medium text-[var(--accent-text)] hover:underline whitespace-nowrap shrink-0"
+                className="inline-flex items-center gap-1 text-xs font-medium text-[var(--accent-link)] hover:underline whitespace-nowrap shrink-0"
               >
                 <span>{t.dashboard.openCalendar}</span>
                 <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
@@ -279,7 +257,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                 <button
                   type="button"
                   onClick={() => onNavigate('calendar')}
-                  className="text-xs font-medium text-[var(--accent-text)] hover:underline whitespace-nowrap text-left"
+                  className="text-xs font-medium text-[var(--accent-link)] hover:underline whitespace-nowrap text-left"
                 >
                   {t.dashboard.scheduleEvent}
                 </button>
@@ -325,7 +303,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
               <button
                 type="button"
                 onClick={() => onNavigate('tasks')}
-                className="inline-flex items-center gap-1 text-xs font-medium text-[var(--accent-text)] hover:underline whitespace-nowrap"
+                className="inline-flex items-center gap-1 text-xs font-medium text-[var(--accent-link)] hover:underline whitespace-nowrap"
               >
                 <span>{t.dashboard.viewAllTasks}</span>
                 <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
@@ -340,7 +318,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                 <button
                   type="button"
                   onClick={() => onNavigate('tasks')}
-                  className="text-xs font-medium text-[var(--accent-500)] hover:underline whitespace-nowrap text-left"
+                  className="text-xs font-medium text-[var(--accent-link)] hover:underline whitespace-nowrap text-left"
                 >
                   {t.dashboard.addFirstTask}
                 </button>
@@ -418,7 +396,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
               <button
                 type="button"
                 onClick={() => onNavigate('habits')}
-                className="inline-flex items-center gap-1 text-xs font-medium text-[var(--accent-text)] hover:underline whitespace-nowrap"
+                className="inline-flex items-center gap-1 text-xs font-medium text-[var(--accent-link)] hover:underline whitespace-nowrap"
               >
                 <span>{t.dashboard.manage}</span>
                 <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
@@ -433,7 +411,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                 <button
                   type="button"
                   onClick={() => onNavigate('habits')}
-                  className="text-xs font-medium text-[var(--accent-500)] hover:underline"
+                  className="text-xs font-medium text-[var(--accent-link)] hover:underline"
                 >
                   {t.dashboard.createFirstHabit}
                 </button>
@@ -492,7 +470,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
               <button
                 type="button"
                 onClick={() => onNavigate('college')}
-                className="inline-flex items-center gap-1 text-xs font-medium text-[var(--accent-text)] hover:underline whitespace-nowrap shrink-0"
+                className="inline-flex items-center gap-1 text-xs font-medium text-[var(--accent-link)] hover:underline whitespace-nowrap shrink-0"
               >
                 <span>{t.dashboard.collegeHub}</span>
                 <ArrowRight className="w-3.5 h-3.5" aria-hidden="true" />
@@ -507,7 +485,7 @@ export const DashboardView: React.FC<DashboardViewProps> = ({
                 <button
                   type="button"
                   onClick={() => onNavigate('college')}
-                  className="text-xs font-medium text-[var(--accent-500)] hover:underline"
+                  className="text-xs font-medium text-[var(--accent-link)] hover:underline"
                 >
                   {t.dashboard.openCollegeHub}
                 </button>

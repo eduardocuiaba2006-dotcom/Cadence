@@ -230,6 +230,7 @@ export default function App() {
     root.style.setProperty('--accent-500', palette.hex500);
     root.style.setProperty('--accent-600', palette.hex600);
     root.style.setProperty('--accent-text', isDarkResolved ? palette.hexTextDark : palette.hex500);
+    root.style.setProperty('--accent-link', isDarkResolved ? palette.hexLinkDark : palette.hexLinkLight);
     root.style.setProperty('--accent-soft', isDarkResolved ? palette.softDark : palette.softLight);
     root.style.setProperty('--accent-ring', palette.ring);
     root.style.setProperty('--accent-contrast', palette.contrastText);
@@ -718,7 +719,7 @@ export default function App() {
                         onClick={() => handleSelectNav(item.id)}
                         className={`w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium transition-colors whitespace-nowrap ${
                           active
-                            ? 'bg-[var(--accent-soft)] text-[var(--accent-text)]'
+                            ? 'bg-[var(--accent-soft)] text-[var(--accent-link)]'
                             : 'text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800'
                         }`}
                       >
@@ -787,7 +788,7 @@ export default function App() {
                     aria-current={active ? 'page' : undefined}
                     className={`w-full flex items-center gap-3 px-3 py-2.5 rounded-lg text-sm font-medium transition-colors whitespace-nowrap ${
                       active
-                        ? 'bg-[var(--accent-soft)] text-[var(--accent-text)]'
+                        ? 'bg-[var(--accent-soft)] text-[var(--accent-link)]'
                         : 'text-slate-600 dark:text-slate-400 hover:text-slate-900 dark:hover:text-slate-100 hover:bg-slate-100/80 dark:hover:bg-slate-800/60'
                     }`}
                   >

@@ -243,7 +243,7 @@ export const TasksView: React.FC<TasksViewProps> = ({
               onClick={() => setCategoryFilter(cat)}
               className={`px-3 py-1.5 text-xs font-medium rounded-lg transition-colors whitespace-nowrap shrink-0 ${
                 categoryFilter === cat
-                  ? 'bg-[var(--accent-soft)] text-[var(--accent-500)]'
+                  ? 'bg-[var(--accent-soft)] text-[var(--accent-link)]'
                   : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800'
               }`}
             >

@@ -133,7 +133,21 @@ test('macro aggregation and remaining targets compute accurately', () => {
 });
 
 test('accent color contrast chooses dark ink for bright colors and white ink for deep colors', () => {
-  assert.equal(computeAccentPalette('#2563EB').contrastText, '#FFFFFF');
+  const cobalt = computeAccentPalette('#2563EB');
+  assert.equal(cobalt.contrastText, '#FFFFFF');
+  assert.equal(cobalt.hexLinkLight, '#1E4FBC');
+  assert.equal(cobalt.hexLinkDark, '#5F83D0');
+  assert.notEqual(cobalt.hexLinkLight, cobalt.hex500);
+  assert.notEqual(cobalt.hexLinkDark, cobalt.hexTextDark);
+
+  const channelSum = (hex: string) =>
+    parseInt(hex.slice(1, 3), 16) + parseInt(hex.slice(3, 5), 16) + parseInt(hex.slice(5, 7), 16);
+  for (const hex of ['#2563EB', '#059669', '#D97706', '#DC2626']) {
+    const p = computeAccentPalette(hex);
+    assert.ok(channelSum(p.hexLinkLight) < channelSum(p.hex500));
+    assert.ok(channelSum(p.hexLinkDark) < channelSum(p.hexTextDark));
+  }
+
   assert.equal(computeAccentPalette('#FACC15').contrastText, '#0F172A');
   assert.equal(computeAccentPalette('invalid').hex500, '#2563EB');
 });

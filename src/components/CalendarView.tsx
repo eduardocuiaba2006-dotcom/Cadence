@@ -275,7 +275,7 @@ export const CalendarView: React.FC<CalendarViewProps> = ({
           aria-pressed={categoryFilter === 'All'}
           className={`px-3 py-1.5 text-xs font-medium rounded-lg border transition-colors whitespace-nowrap ${
             categoryFilter === 'All'
-              ? 'border-[var(--accent-500)] bg-[var(--accent-soft)] text-[var(--accent-text)]'
+              ? 'border-[var(--accent-500)] bg-[var(--accent-soft)] text-[var(--accent-link)]'
               : 'border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800'
           }`}
         >
@@ -291,7 +291,7 @@ export const CalendarView: React.FC<CalendarViewProps> = ({
               aria-pressed={active}
               className={`inline-flex items-center gap-1.5 px-3 py-1.5 text-xs font-medium rounded-lg border transition-colors whitespace-nowrap ${
                 active
-                  ? 'border-[var(--accent-500)] bg-[var(--accent-soft)] text-[var(--accent-text)]'
+                  ? 'border-[var(--accent-500)] bg-[var(--accent-soft)] text-[var(--accent-link)]'
                   : 'border-slate-200 dark:border-slate-800 bg-white dark:bg-slate-900 text-slate-600 dark:text-slate-300 hover:bg-slate-100 dark:hover:bg-slate-800'
               }`}
             >
@@ -349,7 +349,7 @@ export const CalendarView: React.FC<CalendarViewProps> = ({
                   setViewMonth(dt.getMonth());
                   setSelectedDay(todayIso);
                 }}
-                className="text-xs font-medium text-[var(--accent-text)] hover:underline whitespace-nowrap"
+                className="text-xs font-medium text-[var(--accent-link)] hover:underline whitespace-nowrap"
               >
                 {t.calendar.today}
               </button>

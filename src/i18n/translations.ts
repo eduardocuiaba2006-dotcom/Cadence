@@ -152,8 +152,6 @@ export interface Translations {
   };
   dashboard: {
     greeting: (firstName: string) => string;
-    quickTask: string;
-    logWorkout: string;
     dailyGoalsAria: string;
     tasksCompleted: string;
     habitsCheckedToday: string;
@@ -725,8 +723,6 @@ export const TRANSLATIONS: Record<AppLanguage, Translations> = {
     },
     dashboard: {
       greeting: (firstName) => `Visão geral do dia, ${firstName}`,
-      quickTask: 'Nova tarefa',
-      logWorkout: 'Registrar treino',
       dailyGoalsAria: 'Resumo das metas diárias',
       tasksCompleted: 'Tarefas concluídas',
       habitsCheckedToday: 'Hábitos feitos hoje',
@@ -1424,8 +1420,6 @@ export const TRANSLATIONS: Record<AppLanguage, Translations> = {
     },
     dashboard: {
       greeting: (firstName) => `Daily overview, ${firstName}`,
-      quickTask: 'Quick Task',
-      logWorkout: 'Log Workout',
       dailyGoalsAria: 'Daily goals summary',
       tasksCompleted: 'Tasks completed',
       habitsCheckedToday: 'Habits checked today',

@@ -285,7 +285,7 @@ export const CollegeHubView: React.FC<CollegeHubViewProps> = ({
             onClick={() => setCourseFilter('all')}
             className={`px-3 py-1.5 text-xs font-medium rounded-lg transition-colors whitespace-nowrap shrink-0 ${
               courseFilter === 'all'
-                ? 'bg-[var(--accent-soft)] text-[var(--accent-500)]'
+                ? 'bg-[var(--accent-soft)] text-[var(--accent-link)]'
                 : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800'
             }`}
           >
@@ -298,7 +298,7 @@ export const CollegeHubView: React.FC<CollegeHubViewProps> = ({
               onClick={() => setCourseFilter(c.id)}
               className={`px-3 py-1.5 text-xs font-medium rounded-lg transition-colors whitespace-nowrap shrink-0 ${
                 courseFilter === c.id
-                  ? 'bg-[var(--accent-soft)] text-[var(--accent-500)]'
+                  ? 'bg-[var(--accent-soft)] text-[var(--accent-link)]'
                   : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800'
               }`}
             >
@@ -519,7 +519,7 @@ export const CollegeHubView: React.FC<CollegeHubViewProps> = ({
                           <button
                             type="button"
                             onClick={() => handleAdvanceStatus(asgn)}
-                            className="px-3 py-1.5 text-xs font-medium rounded-lg border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-slate-100 hover:border-[var(--accent-500)] hover:text-[var(--accent-500)] transition-colors whitespace-nowrap"
+                            className="px-3 py-1.5 text-xs font-medium rounded-lg border border-slate-200 dark:border-slate-700 text-slate-800 dark:text-slate-100 hover:border-[var(--accent-500)] hover:text-[var(--accent-link)] transition-colors whitespace-nowrap"
                           >
                             {t.college.markStatusBtn(t.enums.assignmentStatus[next])}
                           </button>

@@ -259,6 +259,8 @@ export interface AccentPalette {
   hex500: string;
   hex600: string;
   hexTextDark: string;
+  hexLinkLight: string;
+  hexLinkDark: string;
   softLight: string;
   softDark: string;
   ring: string;
@@ -271,17 +273,23 @@ export function computeAccentPalette(inputHex: string): AccentPalette {
   const g = parseInt(safeHex.slice(3, 5), 16);
   const b = parseInt(safeHex.slice(5, 7), 16);
 
-  // Darken by 14% for hover/600 state
-  const r600 = clampByte(r * 0.86);
-  const g600 = clampByte(g * 0.86);
-  const b600 = clampByte(b * 0.86);
-  const hex600 = `#${r600.toString(16).padStart(2, '0')}${g600.toString(16).padStart(2, '0')}${b600.toString(16).padStart(2, '0')}`.toUpperCase();
+  const toHex = (cr: number, cg: number, cb: number) =>
+    `#${clampByte(cr).toString(16).padStart(2, '0')}${clampByte(cg).toString(16).padStart(2, '0')}${clampByte(cb).toString(16).padStart(2, '0')}`.toUpperCase();
 
-  // Lighten toward white by 32% for crisp dark-mode text/link contrast
+  // Darken by 14% for hover/600 state
+  const hex600 = toHex(r * 0.86, g * 0.86, b * 0.86);
+
+  // Darken by 20% for clickable text in light mode (slightly darker than the normal accent color)
+  const hexLinkLight = toHex(r * 0.8, g * 0.8, b * 0.8);
+
+  // Lighten toward white by 34% for crisp dark-mode accent icons/text contrast
   const rDarkText = clampByte(r + (255 - r) * 0.34);
   const gDarkText = clampByte(g + (255 - g) * 0.34);
   const bDarkText = clampByte(b + (255 - b) * 0.34);
-  const hexTextDark = `#${rDarkText.toString(16).padStart(2, '0')}${gDarkText.toString(16).padStart(2, '0')}${bDarkText.toString(16).padStart(2, '0')}`.toUpperCase();
+  const hexTextDark = toHex(rDarkText, gDarkText, bDarkText);
+
+  // Darken by 14% from dark-mode accent text for clickable text in dark mode (slightly darker while preserving AA contrast)
+  const hexLinkDark = toHex(rDarkText * 0.86, gDarkText * 0.86, bDarkText * 0.86);
 
   // Relative luminance (WCAG 2.1) for contrast-safe foreground text
   const toLinear = (c: number) => {
@@ -295,6 +303,8 @@ export function computeAccentPalette(inputHex: string): AccentPalette {
     hex500: safeHex,
     hex600,
     hexTextDark,
+    hexLinkLight,
+    hexLinkDark,
     softLight: `rgba(${r}, ${g}, ${b}, 0.11)`,
     softDark: `rgba(${r}, ${g}, ${b}, 0.22)`,
     ring: `rgba(${r}, ${g}, ${b}, 0.35)`,

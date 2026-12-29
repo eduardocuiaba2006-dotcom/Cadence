@@ -274,7 +274,7 @@ export const IdeasStudioView: React.FC<IdeasStudioViewProps> = ({
               onClick={() => setShowSketchPad((s) => !s)}
               className={`px-3 py-1.5 text-xs font-medium rounded-lg border transition-colors whitespace-nowrap ${
                 showSketchPad
-                  ? 'border-[var(--accent-500)] bg-[var(--accent-soft)] text-[var(--accent-500)]'
+                  ? 'border-[var(--accent-500)] bg-[var(--accent-soft)] text-[var(--accent-link)]'
                   : 'border-slate-200 dark:border-slate-700 text-slate-700 dark:text-slate-200 hover:border-[var(--accent-500)]'
               }`}
             >
@@ -407,7 +407,7 @@ export const IdeasStudioView: React.FC<IdeasStudioViewProps> = ({
               onClick={() => setKindFilter(k)}
               className={`px-3 py-1.5 text-xs font-medium rounded-lg transition-colors whitespace-nowrap shrink-0 ${
                 kindFilter === k
-                  ? 'bg-[var(--accent-soft)] text-[var(--accent-500)]'
+                  ? 'bg-[var(--accent-soft)] text-[var(--accent-link)]'
                   : 'text-slate-600 dark:text-slate-400 hover:bg-slate-100 dark:hover:bg-slate-800'
               }`}
             >
@@ -452,7 +452,7 @@ export const IdeasStudioView: React.FC<IdeasStudioViewProps> = ({
                       aria-label={t.studio.togglePinAria(item.pinned, item.title)}
                       className={`p-1.5 rounded-lg transition-colors ${
                         item.pinned
-                          ? 'text-[var(--accent-500)] bg-[var(--accent-soft)]'
+                          ? 'text-[var(--accent-link)] bg-[var(--accent-soft)]'
                           : 'text-slate-400 hover:text-slate-700 dark:hover:text-slate-200'
                       }`}
                     >
