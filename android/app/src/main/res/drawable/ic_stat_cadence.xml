@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Status-bar icon: the Cadence "C" from public/icon.svg. Android draws it in one color. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="24dp"
+    android:height="24dp"
+    android:viewportWidth="320"
+    android:viewportHeight="320">
+    <path
+        android:pathData="M230,68A112,112 0,1 0,230 252"
+        android:strokeColor="#FFFFFFFF"
+        android:strokeWidth="46"
+        android:strokeLineCap="round" />
+    <path
+        android:fillColor="#FFFFFFFF"
+        android:pathData="M214,160a24,24 0,1 0,48 0a24,24 0,1 0,-48 0" />
+</vector>

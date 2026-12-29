@@ -1,0 +1,21 @@
+{
+  "appId": "com.cadence.planner",
+  "appName": "Cadence",
+  "webDir": "dist",
+  "backgroundColor": "#000000",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#000000",
+    "allowMixedContent": false,
+    "webContentsDebuggingEnabled": true,
+    "adjustMarginsForEdgeToEdge": "auto"
+  },
+  "plugins": {
+    "LocalNotifications": {
+      "smallIcon": "ic_stat_cadence",
+      "iconColor": "#2563EB"
+    }
+  }
+}

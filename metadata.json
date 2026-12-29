@@ -1,0 +1,6 @@
+{
+  "name": "Cadence",
+  "description": "All-in-one personal planner with Google Calendar sync, tasks, habits, gym and Health Connect tracking, nutrition logging, creative idea dumps, and college organization.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
